@@ -1,0 +1,2 @@
+firmware/md1img.img filter=lfs diff=lfs merge=lfs -text
+/firmware/md1img.img filter=lfs diff=lfs merge=lfs -text
